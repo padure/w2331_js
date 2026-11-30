@@ -46,10 +46,12 @@
             background-color: #73a5b7;
             border: 2px outset gray;
         }
-        #buttons{
+
+        #buttons {
             margin-bottom: 20px;
         }
-        #buttons button{
+
+        #buttons button {
             background-color: #73a5b7;
             color: white;
             padding: 8px 20px;
@@ -64,6 +66,7 @@
             <button id="reset">Reset</button>
             <button id="auto-plus">Auto plus</button>
             <button id="auto-minus">Auto minus</button>
+            <button id="auto-color">Auto color</button>
             <button id="stop">Stop</button>
         </div>
         <main>
@@ -81,6 +84,7 @@
         const autoPlus = document.getElementById("auto-plus");
         const autoMinus = document.getElementById("auto-minus");
         const stop = document.getElementById("stop");
+        const autoColor = document.getElementById("auto-color");
         let number = Number(localStorage.getItem("number") ?? result.textContent);
         let interval = null;
         //Afisare in continut
@@ -99,7 +103,7 @@
             localStorage.setItem("number", number);
         });
         //Reset
-        reset.addEventListener("click", ()=>{
+        reset.addEventListener("click", () => {
             number = 0;
             result.textContent = number;
             localStorage.setItem("number", 0);
@@ -107,24 +111,36 @@
         // Auto plus
         autoPlus.addEventListener("click", () => {
             clearInterval(interval);
-            interval = setInterval(()=>{
+            interval = setInterval(() => {
                 number++;
                 result.textContent = number;
                 localStorage.setItem("number", number);
             }, 500);
         });
         //Auto minus
-        autoMinus.addEventListener("click", ()=>{
+        autoMinus.addEventListener("click", () => {
             clearInterval(interval);
-            interval = setInterval(()=>{
+            interval = setInterval(() => {
                 number--;
                 result.textContent = number;
                 localStorage.setItem("number", number);
             }, 500);
         });
         //Stop
-        stop.addEventListener("click", ()=>{
+        stop.addEventListener("click", () => {
             clearInterval(interval);
+        });
+        //Auto color
+        autoColor.addEventListener("click", () => {
+            setInterval(() => {
+                let valueR = Math.floor(Math.random() * 100) - 1;
+                let valueG = Math.floor(Math.random() * 100) - 1;
+                let valueB = Math.floor(Math.random() * 100) - 1;
+                let r = String(valueR).padStart(2, "0");
+                let g = String(valueG).padStart(2, "0");
+                let b = String(valueB).padStart(2, "0");
+                document.body.style.backgroundColor = `#${r}${g}${b}`;
+            }, 1000);
         });
     </script>
 </body>
