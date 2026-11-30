@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function ProdusnumerePozitive (arr){
+            let produs = 1
+            for (let i = 0; i < arr.length; i++) {
+                if(arr[i] > 0){
+                    produs *=   arr[i];
+                }
+                
+            }
+            return produs;
+        }
+        let numere = [ 2, -3, 4, 0, 5, -1];
+        console.log(ProdusnumerePozitive(numere));
+    </script>
+    
+</body>
+</html>

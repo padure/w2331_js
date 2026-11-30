@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 15</title>
+</head>
+<body>
+    <script>
+        function curataArray(arr){
+            let rezultat = [];
+
+            for(let i = 0; i< arr.length; i++){
+                if(arr[i]){
+                    rezultat.push(arr[i]);
+                }
+            }
+            return rezultat;
+        }
+
+        const valori = [1, false, 0, "", "salut", null, undefined, NaN];
+        console.log(curataArray(valori));
+    </script>
+</body>
+</html>

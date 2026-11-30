@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dediu Lucian</title>
+</head>
+<body>
+    <script>
+        function transformaTitlu(text) {
+            let cuvinte = text.split(" ");
+            let rezultat = "";
+            for (let cuvant of cuvinte){
+                rezultat = rezultat +cuvant[0].toUpperCase() + cuvant.substring(1)+ " ";
+            }
+            return rezultat;
+        }
+        let text = "salut lume"
+        console.log(transformaTitlu(text));
+    </script>
+</body>
+</html>

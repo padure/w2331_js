@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 7</title>
+</head>
+<body>
+    <script>
+        function eleminaDuplicate(arr) {
+            let rezultat = [];
+            for(let i = 0; i < arr.length; i++) {
+                if(!rezultat.includes(arr[i])) {
+                    rezultat.push(arr[i]);
+                }
+            }
+            return rezultat;
+        }
+        let num = [1, 2, 2 ,3, 4, 4, 5];
+        let del = eleminaDuplicate(num);
+        for(let i = 0; i < del.length; i++) {
+            console.log(del[i]);
+        }
+    </script>
+</body>
+</html>

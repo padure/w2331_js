@@ -7,14 +7,23 @@
 </head>
 <body>
     <script>
+        let min = 10000;
+        let max = 0;
         let suma = 0;
         const i = Number(prompt("Cate numere vrei sa introduci ?"));
         for (let n = 0; n < i; n++) {
             const numar = Number(prompt("Scrie numarul."));
+            if(numar > max){
+                max = numar;
+            }
+            if(numar < min){
+                min = numar;
+            }
             suma += numar;
         } 
         let media = suma / i;
         alert(`Suma numerelor este: ${suma}, media este: ${media}`);
+        alert(`Numarul maximal este: ${max}, numarul minim: ${min}`);
     </script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SP3</title>
+</head>
+
+<body>
+    <script>
+        let ales = Number(prompt("Alege un număr între 1 și 6:"));
+        let zar;
+        let aruncari = 0;
+
+        do {
+            zar = Math.floor(Math.random() * 6) + 1;
+            aruncari++;
+
+            console.log("A fost aruncat: " + zar);
+
+            if (zar === ales) {
+                console.log("A aparut numrul ales!");
+            }
+        } while (zar !== ales);
+
+        console.log("A fost nevoie de " + aruncari + " aruncari");
+
+    </script>
+</body>
+
+</html>

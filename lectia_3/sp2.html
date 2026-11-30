@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarcina practica 2</title>
+</head>
+<body>
+    <script>
+        const longestString = function(lista){
+            let longer = lista[0];
+            for (let i = 1; i < lista.length; i++) {
+                if (longer.length < lista[i].length) longer = lista[i];
+            } 
+            return longer;
+        }
+        const lista = ["Orange", "Apple", "Grape"];
+        console.log(longestString(lista));
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 9</title>
+</head>
+<body>
+    <script>
+        function celMaiLungCuvant(text){
+            let cuvant = text.split(" ");
+            let celMaiLung = "";
+            for (i = 0; i < cuvant.length; i++){
+                if(cuvant[i].length > celMaiLung.length){
+                    celMaiLung = cuvant[i];
+                }
+            }
+            return celMaiLung;
+        }
+        let propozitie = prompt ("Cel mai lung cuvant este");
+        let rezultat = celMaiLungCuvant (propozitie);
+        console.log ("Cel mai lung cuvant este: " + rezultat);
+    </script>
+</body>
+</html>

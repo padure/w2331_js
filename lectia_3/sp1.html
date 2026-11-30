@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //1
+        const greatest = function(lista){
+            let max = lista[0];
+            for (let i = 1; i < lista.length; i++)
+                if (lista[i] > max) max = lista[i];
+            return max;
+        }
+
+        let lista = [1,12,2,52,12,41];
+        console.log(greatest(lista));
+    
+    //
+    </script>
+</body>
+</html>

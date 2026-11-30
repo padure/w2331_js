@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema30</title>
+</head>
+<body>
+    <script>
+        function sumaPare(numere){
+            let suma = 0;
+
+            for(let numar of numere) {
+                if (numar % 2 == 0) {
+                    suma += numar;
+                }
+            }
+            return suma;
+        }
+        console.log(sumaPare([2,4,3,6,9]));
+    </script>
+</body>
+</html>
