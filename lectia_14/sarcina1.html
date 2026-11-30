@@ -62,6 +62,9 @@
     <section>
         <div id="buttons">
             <button id="reset">Reset</button>
+            <button id="auto-plus">Auto plus</button>
+            <button id="auto-minus">Auto minus</button>
+            <button id="stop">Stop</button>
         </div>
         <main>
             <button id="plus">+</button>
@@ -75,7 +78,11 @@
         const minus = document.getElementById("minus");
         const result = document.querySelector(".result");
         const reset = document.getElementById("reset");
+        const autoPlus = document.getElementById("auto-plus");
+        const autoMinus = document.getElementById("auto-minus");
+        const stop = document.getElementById("stop");
         let number = Number(localStorage.getItem("number") ?? result.textContent);
+        let interval = null;
         //Afisare in continut
         result.textContent = number;
 
@@ -96,6 +103,28 @@
             number = 0;
             result.textContent = number;
             localStorage.setItem("number", 0);
+        });
+        // Auto plus
+        autoPlus.addEventListener("click", () => {
+            clearInterval(interval);
+            interval = setInterval(()=>{
+                number++;
+                result.textContent = number;
+                localStorage.setItem("number", number);
+            }, 500);
+        });
+        //Auto minus
+        autoMinus.addEventListener("click", ()=>{
+            clearInterval(interval);
+            interval = setInterval(()=>{
+                number--;
+                result.textContent = number;
+                localStorage.setItem("number", number);
+            }, 500);
+        });
+        //Stop
+        stop.addEventListener("click", ()=>{
+            clearInterval(interval);
         });
     </script>
 </body>
