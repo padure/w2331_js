@@ -1,23 +1,26 @@
 <!DOCTYPE html>
 <html lang="ro">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sarcina 1</title>
     <style>
-        *{
+        * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
-        body{
+
+        body {
             display: flex;
             align-items: center;
             justify-content: center;
             background-color: #a0c6d4;
             height: 100dvh;
         }
-        main{
+
+        main {
             display: flex;
             gap: 20px;
             height: 45dvh;
@@ -25,13 +28,15 @@
             padding: 25px;
             box-shadow: 0 0 5px white;
         }
-        main button{
+
+        main button {
             width: 10dvw;
             background-color: #73a5b7;
             font-size: 5rem;
-            color: white; 
+            color: white;
         }
-        .result{
+
+        .result {
             flex: 1;
             display: flex;
             justify-content: center;
@@ -39,17 +44,60 @@
             font-size: 6rem;
             color: white;
             background-color: #73a5b7;
+            border: 2px outset gray;
+        }
+        #buttons{
+            margin-bottom: 20px;
+        }
+        #buttons button{
+            background-color: #73a5b7;
+            color: white;
+            padding: 8px 20px;
+            font-size: 0.9rem;
         }
     </style>
 </head>
-<body>
-    <main>
-        <button id="plus">+</button>
-        <div class="result">0</div>
-        <button id="minus">-</button>
-    </main>
-    <script>
 
+<body>
+    <section>
+        <div id="buttons">
+            <button id="reset">Reset</button>
+        </div>
+        <main>
+            <button id="plus">+</button>
+            <div class="result">0</div>
+            <button id="minus">-</button>
+        </main>
+    </section>
+
+    <script>
+        const plus = document.getElementById("plus");
+        const minus = document.getElementById("minus");
+        const result = document.querySelector(".result");
+        const reset = document.getElementById("reset");
+        let number = Number(localStorage.getItem("number") ?? result.textContent);
+        //Afisare in continut
+        result.textContent = number;
+
+        //Plus
+        plus.addEventListener("click", () => {
+            number++;
+            result.textContent = number;
+            localStorage.setItem("number", number);
+        });
+        //Minus
+        minus.addEventListener("click", () => {
+            number--;
+            result.textContent = number;
+            localStorage.setItem("number", number);
+        });
+        //Reset
+        reset.addEventListener("click", ()=>{
+            number = 0;
+            result.textContent = number;
+            localStorage.setItem("number", 0);
+        });
     </script>
 </body>
+
 </html>
