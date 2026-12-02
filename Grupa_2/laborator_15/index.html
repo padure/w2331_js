@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalog de cursuri — laborator_15</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header class="antet">
+      <p class="eyebrow">LABORATOR 15 · JAVASCRIPT DOM</p>
+      <h1 id="titluPagina">Catalog de cursuri</h1>
+      <p id="subtitlu">Selectarea și actualizarea elementelor HTML.</p>
+    </header>
+    <main id="catalog" class="grila" aria-label="Catalog cursuri">
+      <article id="curs-js" class="curs" data-nivel="incepator">
+        <span class="eticheta">Front-end</span>
+        <h2>JavaScript</h2>
+        <p>Structuri, funcții și prelucrarea documentului.</p>
+        <a class="detalii" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">Detalii</a>
+      </article>
+      <article id="curs-css" class="curs" data-nivel="incepator">
+        <span class="eticheta">Interfață</span>
+        <h2>CSS</h2>
+        <p>Prezentarea vizuală a paginilor.</p>
+        <a class="detalii" href="https://developer.mozilla.org/en-US/docs/Web/CSS">Detalii</a>
+      </article>
+      <article id="curs-react" class="curs" data-nivel="intermediar">
+        <span class="eticheta">Bibliotecă</span>
+        <h2>React</h2>
+        <p>Componente și interfețe declarative.</p>
+        <a class="detalii" href="https://react.dev/">Detalii</a>
+      </article>
+      <article id="curs-node" class="curs" data-nivel="intermediar">
+        <span class="eticheta">Server</span>
+        <h2>Node.js</h2>
+        <p>Execuția JavaScript în afara browserului.</p>
+        <a class="detalii" href="https://nodejs.org/">Detalii</a>
+      </article>
+    </main>
+    <section class="raport" aria-label="Rezultatul prelucrării">
+      <h2>Rezultatul prelucrării</h2>
+      <p id="rezultat">Raportul va fi generat prin cod JavaScript.</p>
+    </section>
+  </div>
+</body>
+</html>

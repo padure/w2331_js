@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca digitala</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: black;
+            color: white;
+        }
+        main{
+            width: 900px;
+            margin: 20px auto;
+            border: 1px solid white;
+            padding: 5px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        nav{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 8dvh;
+            gap: 5px;
+            border: 1px solid white;
+        }
+        nav a{
+            text-decoration: none;
+            color: white;
+        }
+        form{
+            width: 400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .form-group{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        main h3{
+            text-align: center;
+        }
+        .form-group input{
+            padding: 4px;
+            background-color: black;
+            color: white;
+            outline: 2px solid white;
+            border: none;
+        }
+        form button{
+            background-color: black;
+            color: white;
+            border: 1px solid white;
+            outline: 1px solid white;
+            padding: 3px;
+            margin-top: 10px;
+        }
+        form button:hover{
+            background-color: #2a2a2a;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav>
+            <a href="/">Acasa</a>
+            <a href="/books.html">Carti</a>
+        </nav>
+        <h3>Adauga o carte</h3>
+        <section>
+            <form action="#" method="post" id="addBook">
+                <div class="form-group">
+                    <label for="titlu">Titlul</label>
+                    <input type="text" name="titlu" id="titlu" placeholder="Titlul">
+                </div>
+                <div class="form-group">
+                    <label for="autor">Autor</label>
+                    <input type="text" name="autor" id="autor" placeholder="Autor">
+                </div>
+                <div class="form-group">
+                    <label for="pagini">Pagini</label>
+                    <input type="number" name="pagini" id="pagini" placeholder="Pagini">
+                </div>
+                <div class="form-group">
+                    <label for="pret">Pret</label>
+                    <input type="number" name="pret" id="pret" placeholder="Pret">
+                </div>
+                <button type="submit">Adauga</button>
+            </form>
+        </section>
+    </main>
+    <script>
+
+    </script>
+</body>
+</html>

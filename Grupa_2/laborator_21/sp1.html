@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarcina practica 1</title>
+    <style>
+        body{
+            margin: 0 5rem;
+            background-color: #f7f9fb;
+        }
+        section{
+            display: flex;
+            gap: 20px;
+        }
+        section > div{
+            width: 50%;
+        }
+        .formular{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .formular input{
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #236ba7;
+        }
+        .focus{
+            display: flex;
+            align-items: end;
+        }
+        .focus p{
+            padding: 8px;
+            margin: 0;
+            background-color: #ebf4fd;
+            border-radius: 5px;
+            color: #236ba7;
+            font-weight: bolder;
+        }
+        .border{
+            border: 1px solid #236ba7;
+            outline: 1px solid #236ba7;
+        }
+    </style>
+</head>
+<body>
+    <h4>Identificare cursant</h4>
+    <section>
+        <div class="formular">
+            <label for="nume_prenume">Nume și prenume</label>
+            <input type="text" name="nume_prenume" id="nume_prenume" placeholder="Nume și prenume"> 
+        </div>
+        <div class="focus">
+            <p>FOCUS: câmpul nume</p>
+        </div>
+    </section>
+    <script>
+        const numePrenume = document.getElementById("nume_prenume");
+        numePrenume.addEventListener("focus", () =>{
+            numePrenume.classList.add("border");
+            const text = document.querySelector(".focus > p");
+            text.textContent = "Focus: " + numePrenume.value;
+        });
+    </script>
+</body>
+</html>

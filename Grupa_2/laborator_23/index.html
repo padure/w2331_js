@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca digitala</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: black;
+            color: white;
+        }
+        main{
+            width: 900px;
+            margin: 20px auto;
+            border: 1px solid white;
+            padding: 5px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        nav{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 8dvh;
+            gap: 5px;
+            border: 1px solid white;
+        }
+        nav a{
+            text-decoration: none;
+            color: white;
+        }
+        #books{
+            padding: 5px;
+            border: 1px solid white;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        #books > div{
+            border: 1px solid white;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav>
+            <a href="/">Acasa</a>
+            <a href="/books.html">Carti</a>
+        </nav>
+        <h3>Lista cartilor din biblioteca online</h3>
+        <section id="books">Lipsesc date...</section>
+    </main>
+    <script>
+        const booksSection = document.getElementById("books");
+        const URL = "http://localhost:3000/books";
+
+        fetch(URL)
+            .then(response => response.json())
+            .then( books => {
+                booksSection.innerHTML = "";
+                books.forEach( book => {
+                    booksSection.innerHTML += `<div>${book.titlu}</div>`;
+                } );
+            } );
+    </script>
+</body>
+</html>

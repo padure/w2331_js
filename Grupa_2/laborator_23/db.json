@@ -1,0 +1,11 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "titlu": "Micul Prinț",
+            "autor": "Antoine de Saint-Exupéry",
+            "pagini": 258,
+            "pret": 2587
+        }
+    ]
+}

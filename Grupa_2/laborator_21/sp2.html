@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarcina practica 2</title>
+    <style>
+        body{
+            margin: 0 5rem;
+            background-color: #f7f9fb;
+        }
+        section{
+            display: flex;
+            gap: 20px;
+        }
+        section > div{
+            width: 50%;
+        }
+        .formular{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .formular input{
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #236ba7;
+        }
+        .focus{
+            display: flex;
+            align-items: end;
+        }
+        .focus p{
+            padding: 8px;
+            margin: 0;
+            background-color: #fdedef;
+            border-radius: 5px;
+            color: #bf3f4f;
+            font-weight: bolder;
+        }
+    </style>
+</head>
+<body>
+    <h4>Verifica adresa de email</h4>
+    <section>
+        <div class="formular">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Email"> 
+        </div>
+        <div class="focus">
+            <p>Adresa incompleta</p>
+        </div>
+    </section>
+    <script>
+        const email = document.getElementById("email");
+        email.addEventListener("blur", (event) =>{
+            const text = event.target.value.trim();
+            const pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/ig;
+            const stare = pattern.test(text);
+            const mesaj = stare ? "Adresa valida" : "Adresa incompleta";
+            const focus = document.querySelector(".focus > p");
+            
+            if(stare){
+                focus.style.backgroundColor = "#ebf4fd";
+                focus.style.color = "#236ba7";
+            } else{
+                focus.style.backgroundColor = "";
+                focus.style.color = "";
+            }
+
+            focus.textContent = mesaj;
+        });
+    </script>
+</body>
+</html>

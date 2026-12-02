@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Interval</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <nav class="h-10 w-1/4 m-auto mt-40 bg-indigo-500 flex items-center justify-center gap-10 text-white">
+        <button id="start" class="hover:cursor-pointer hover:bg-indigo-700 py-1 px-3 rounded-md">
+            Start
+        </button>
+        <button id="pauza" class="hover:cursor-pointer hover:bg-indigo-700 py-1 px-3 rounded-md">
+            Pauza
+        </button>
+        <button id="stop" class="hover:cursor-pointer hover:bg-indigo-700 py-1 px-3 rounded-md">
+            Stop
+        </button>
+    </nav>
+    <main id="content" class="w-1/4 m-auto mt-8 shadow-md p-8 flex items-center justify-center text-7xl text-indigo-500 bg-indigo-50">
+        0
+    </main>
+    <script>
+        const contentElement = document.getElementById("content");
+        const startBtn = document.getElementById("start");
+        const pauzaBtn = document.getElementById("pauza");
+        const stopBtn  = document.getElementById("stop");
+        let interval;
+        let contor = 0;
+
+        startBtn.addEventListener("click", ()=>{
+            interval = setInterval(()=>{
+                contor++;
+                contentElement.textContent = contor;
+            }, 1000);
+        });
+
+        stopBtn.addEventListener('click', ()=>{
+            contor = 0;
+            clearInterval(interval);
+            contentElement.textContent = 0;
+        });
+    </script>
+</body>
+</html>

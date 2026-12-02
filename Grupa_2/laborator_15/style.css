@@ -1,0 +1,21 @@
+* {box-sizing:border-box}
+:root {font-family:Arial,Helvetica,sans-serif;color:#161e2a;background:#f2f3f5}
+body {margin:0}
+.container {max-width:1050px;padding:40px 24px;margin:auto}
+.antet {margin-bottom:28px}
+.eyebrow {font-size:12px;letter-spacing:.16em;color:#777;font-weight:700}
+h1 {font-size:36px;margin:4px 0 12px}
+#subtitlu {color:#657082}
+.grila {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.curs {background:white;border:1px solid #dcdfe4;border-radius:12px;padding:24px}
+.curs h2 {margin:13px 0 8px}
+.curs p {min-height:28px;color:#56606b}
+.eticheta {font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#637083}
+.detalii {color:#205c8e;text-decoration:underline;text-underline-offset:3px}
+.raport {background:#e9ebee;border:1px solid #d5d9df;border-radius:12px;padding:18px 24px;margin-top:24px}
+.raport h2 {font-size:18px;margin:0 0 10px}
+#rezultat {color:#3f4954;margin:0}
+.recomandat {outline:3px solid #7d858e;outline-offset:-3px}
+.incepator {border-left:5px solid #6b7280}
+.evidentiat {background:#e3e8ee;border-color:#909aa7}
+@media(max-width:680px){.grila{grid-template-columns:1fr}.container{padding:25px 16px}}
