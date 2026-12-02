@@ -7,6 +7,41 @@
     <link rel="stylesheet" href="./css/app.css">
 </head>
 <body>
-    
+    <main>
+        <section id="title">
+            <h2>Calculator cost livrare</h2>
+            <p>Estimati pretul une epedieri (tarife didactice)</p>
+        </section>
+        <section class="container">
+            <section class="formular">
+                <form action="" method="post">
+                    <div>
+                        <label for="distanta">Distanta (km)</label>
+                        <input type="number" name="distanta" id="distanta">
+                    </div>
+                    <div>
+                        <label for="tipul_livrarii">Tipul livrarii</label>
+                        <select name="tipul_livrarii" id="tipul_livrarii">
+                            <option value="Standard">Standard</option>
+                            <option value="Express">Express</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="greutate">Greutate</label>
+                        <input type="number" name="greutate" id="greutate">
+                    </div>
+                    <button type="reset" id="reset">Resetare</button>
+                </form>
+            </section>
+            <section class="sumar">
+                <h4>Sumar estimare</h4>
+                <div id="rezultat"></div>
+                <div id="total">
+                    <b>Total</b>
+                    <span id="cost">0.00 MDL</span>
+                </div>
+            </section>
+        </section>
+    </main>
 </body>
 </html>

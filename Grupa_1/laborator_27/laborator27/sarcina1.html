@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarcina nr.1</title>
+    <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+    <main>
+        <h3 class="title">Coș de cumpărături</h3>
+        <p class="description">Adăugați produse și urmăriți bugetul disponibil.</p>
+        <section class="container">
+            <section id="products">
+                <!-- Produsul 1 -->
+                <article class="product">
+                    <div class="info">
+                        <h5>Mouse</h5>
+                        <div class="price">150 MDL</div>
+                    </div>
+                    <button class="add-to-cart">Adaugă în coș</button>
+                </article>
+                <!-- Produsul 2 -->
+                <article class="product">
+                    <div class="info">
+                        <h5>Tastatură</h5>
+                        <div class="price">250 MDL</div>
+                    </div>
+                    <button class="add-to-cart">Adaugă în coș</button>
+                </article>
+                <!-- Produsul 3 -->
+                <article class="product">
+                    <div class="info">
+                        <h5>Căști</h5>
+                        <div class="price">300 MDL</div>
+                    </div>
+                    <button class="add-to-cart">Adaugă în coș</button>
+                </article>
+            </section>
+            <section id="cart">
+                <div class="row">
+                    <h6>Buget (MDL)</h6>
+                    <div id="buget">0</div>
+                </div>
+                <div id="table">
+                    <div class="row">
+                        <b>Produs</b>
+                        <b>Subtotal</b>
+                    </div>
+                    <!-- Produse adaugate in cos -->
+                    <div class="row produs"></div>
+                    <div class="total">
+                        <h4>Total: <b id="total-buget">0</b> MDL</h4>
+                        <h4>Rămas: <b id="ramas-buget">0</b> MDL</h4>
+                    </div>
+                    <button id="clear">Golește coșul</button>
+                </div>         
+            </section>
+        </section>
+    </main>
+</body>
+</html>
