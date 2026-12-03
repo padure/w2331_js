@@ -147,3 +147,21 @@ main > .container{
     cursor: pointer;
     border: 1px solid #eaf2f8;
 }
+
+.card{
+    display: flex;
+    justify-content: space-between;
+}
+
+.group{
+    display: flex;
+    gap: 10px;
+}
+
+.group > button{
+    width: 25px;
+}
+
+#table > .produs{
+    flex-direction: column;
+}

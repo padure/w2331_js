@@ -14,6 +14,7 @@ Array.from(addToCart).forEach( btn => {
         const pretProdus = document.createElement("div");
         pretProdus.textContent = pret;
         const group = document.createElement("div");
+        group.classList.add("group");
         const plusElement = document.createElement("button");
         plusElement.textContent = "+";
         const minusElement = document.createElement("button");
