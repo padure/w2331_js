@@ -10,7 +10,7 @@
     <main>
         <section id="title">
             <h2>Calculator cost livrare</h2>
-            <p>Estimati pretul une epedieri (tarife didactice)</p>
+            <p>Estimati pretul une expedieri (tarife didactice)</p>
         </section>
         <section class="container">
             <section class="formular">
@@ -35,7 +35,24 @@
             </section>
             <section class="sumar">
                 <h4>Sumar estimare</h4>
-                <div id="rezultat"></div>
+                <div id="rezultat">
+                    <div class="row">
+                        <div class="tarif">Tarif fix</div>
+                        <div class="pret" id="tarif">25 MDL</div>
+                    </div>
+                    <div class="row">
+                        <div class="tarif">Distanță</div>
+                        <div class="pret" id="distanta-cost">0 MDL</div>
+                    </div>
+                    <div class="row">
+                        <div class="tarif">Greutate</div>
+                        <div class="pret" id="greutate-cost">0 MDL</div>
+                    </div>
+                    <div class="row">
+                        <div class="tarif">Supliment express</div>
+                        <div class="pret" id="supliment">0 MDL</div>
+                    </div>
+                </div>
                 <div id="total">
                     <b>Total</b>
                     <span id="cost">0.00 MDL</span>
@@ -43,5 +60,6 @@
             </section>
         </section>
     </main>
+    <script src="./js/app.js"></script>
 </body>
 </html>

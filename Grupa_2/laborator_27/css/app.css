@@ -64,6 +64,12 @@ form input,
 form select{
     width: 100%;
     padding: 5px;
+    border: 2px solid #d0e3f2;
+    border-radius: 5px;
+}
+
+form input:focus{
+    outline: 2px solid #d0e3f2;
 }
 
 form button{
@@ -82,4 +88,27 @@ form button:hover{
     transform: translateY(-1px);
     cursor: pointer;
     background-color: #d0e3f2;
+}
+
+#rezultat{
+    border-bottom: 2px solid #d0e3f2;
+}
+
+.sumar #total{
+    display: flex;
+    justify-content: space-between;
+}
+
+.sumar #total #cost{
+    color: #2775ba;
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+
+#rezultat > .row{
+    display: flex;
+    justify-content: space-between;
+    color: #6c7a85;
+    margin-bottom: 5px;
+    font-size: 14px;
 }
