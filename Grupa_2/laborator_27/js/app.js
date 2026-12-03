@@ -36,5 +36,9 @@ greutate.addEventListener("blur", (event) =>{
 });
 //Tipul Livrarii
 tipulLivrarii.addEventListener("change", (event) => {
-    livrare.tipulLivrarii = event.target.value;
+    let value = (event.target.value === "Standard") ? 0 : 30;
+    let total = distanta.value * livrare.distanta + greutate.value * livrare.greutate + 25;
+    suplimentResult.textContent = value.toFixed(2) + " MDL";
+    costTotal = value + total;
+    cost.textContent = costTotal + " MDL";
 });
